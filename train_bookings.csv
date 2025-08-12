@@ -1,0 +1,24 @@
+Passenger_Name,Age,Gender,PWD_Status,Berth_Allocated,Booking_Time,Seat_Number
+Rajesh Kumar,65,Male,No,Lower,2025-06-21 13:51:36,L01
+Priya Sharma,28,Female,No,Lower,2025-06-21 13:51:36,L02
+Amit Singh,45,Male,Yes,Lower,2025-06-21 13:51:36,L03
+Sunita Devi,72,Female,No,Lower,2025-06-21 13:51:36,L04
+Rajesh Kumar,65,Male,No,Lower,2025-06-21 13:52:55,L01
+Priya Sharma,28,Female,No,Lower,2025-06-21 13:52:55,L02
+Amit Singh,45,Male,Yes,Lower,2025-06-21 13:52:55,L03
+Sunita Devi,72,Female,No,Lower,2025-06-21 13:52:55,L04
+Vikram Patel,35,Male,No,Middle,2025-06-21 13:52:55,M01
+Rajesh Kumar,65,Male,No,Lower,2025-06-21 13:56:53,L01
+Priya Sharma,28,Female,No,Lower,2025-06-21 13:56:53,L02
+Amit Singh,45,Male,Yes,Lower,2025-06-21 13:56:53,L03
+Sunita Devi,72,Female,No,Lower,2025-06-21 13:56:53,L04
+Vikram Patel,35,Male,No,Middle,2025-06-21 13:56:53,M01
+Rajesh Kumar,65,Male,No,Lower,2025-06-21 13:57:34,L01
+Priya Sharma,28,Female,No,Lower,2025-06-21 13:57:34,L02
+Amit Singh,45,Male,Yes,Lower,2025-06-21 13:57:34,L03
+Sunita Devi,72,Female,No,Lower,2025-06-21 13:57:34,L04
+klaus,21,Male,No,Middle,2025-06-21 14:13:46,M01
+"This project focuses on building a rule-based train seat allocation system that simulates how railway seats are assigned based on fixed government or railway rules, without using any machine learning. The system takes basic input fields such as passenger name, age, gender, and disability (PWD) status. Based on these inputs, a set of predefined conditions is applied — for example, if the passenger is a senior citizen (age 60 or above) or differently-abled, they are given preference for a lower berth. Similarly, children below the age of 5 are assumed to travel with a guardian and are not allotted a separate seat. The logic also handles preferences based on gender, especially for female passengers. Once a passenger’s details are entered and rules are applied, the system generates an output that includes the berth assigned and stores this information in a structured CSV file. This file acts as a record for all processed bookings. The implementation is done in a Jupyter Notebook using Python, with libraries like pandas for CSV handling. This project is fully interpretable, does not require any training data, and is ideal for simulating real-world Indian Railways seat allocation behavior in a transparent and customizable way.",31,Male,No,Middle,2025-06-21 14:15:38,M02
+klaus,21,Male,No,Middle,2025-06-22 15:24:36,M01
+klaus,21,Male,No,Middle,2025-06-22 16:18:46,M01
+summi,23,Male,No,Middle,2025-06-22 16:19:15,M02

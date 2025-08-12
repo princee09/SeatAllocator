@@ -1,0 +1,16 @@
+Passenger_Name,Age,Gender,PWD_Status,Berth_Allocated,Booking_Time,Seat_Number,Seat_ID,ML_Confidence,Satisfaction_Score,Cabin_Number
+klaus,21,Male,No,Lower,2025-06-21 16:01:48,L01,0.0,0.5,7.8,
+summi,23,Male,No,Lower,2025-06-21 16:02:33,L02,1.0,0.564,6.13,
+anna,59,Female,No,Lower,2025-06-21 16:03:43,L03,2.0,0.5,7.97,
+klaus,21,Male,No,Lower,2025-06-21 17:56:54,1,,0.772,8.5,1.0
+summi,23,Male,No,Lower,2025-06-21 17:57:31,4,,0.939,9.99,1.0
+Harshit,23,Male,No,Lower,2025-06-21 17:58:03,9,,0.707,9.29,2.0
+Anki,23,Male,No,Lower,2025-06-21 17:58:23,12,,0.854,7.11,2.0
+riya,21,Female,No,Lower,2025-06-21 17:58:59,17,,0.792,8.09,3.0
+klaus,21,Male,No,Side Lower,2025-06-21 18:19:00,7,,0.6,7.0,1.0
+riya ,22,Female,No,Lower,2025-06-21 18:25:19,1,,0.6,7.0,1.0
+klaus,21,male,no,Upper,2025-06-22 19:56:44,3,,0.774,7.15,1.0
+aditi,21,femal,no,Middle,2025-06-22 19:57:13,2,,0.716,8.18,1.0
+shreya,21,female,ni,Side Lower,2025-06-22 19:57:50,7,,0.704,9.88,1.0
+klaus,21,male,no,Upper,2025-06-22 21:34:28,3,,0.854,7.5,1.0
+elijah,33,male,no,Upper,2025-06-23 02:10:42,3,,0.837,7.5,1.0
